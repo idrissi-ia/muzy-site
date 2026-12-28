@@ -1,0 +1,9 @@
+{
+  "latest_version": 1,
+  "latest_version_name": "1.0.1",
+  "min_supported_version": 1,
+  "kill_switch": false,
+  "deadline_utc": "",
+  "update_url": "https://idrissi-ia.github.io/muzy-site/download.html",
+  "message": ""
+}
