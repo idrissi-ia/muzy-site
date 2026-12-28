@@ -1,6 +1,6 @@
 {
-  "latest_version": 1,
-  "latest_version_name": "1.0.1",
+  "latest_version": 19,
+  "latest_version_name": "1.0.19",
   "min_supported_version": 1,
   "kill_switch": false,
   "deadline_utc": "",
